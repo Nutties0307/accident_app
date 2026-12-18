@@ -1,0 +1,14 @@
+.git
+accident-mobile
+__pycache__
+.venv
+.env
+.saferoute_secret
+*.gpkg
+*.pbf
+demo_start.db
+demo_end.db
+accident_app.before_test.db
+accident_app_backup.db
+accident_app.db.bak
+new_high_points.csv
