@@ -10,7 +10,7 @@ import AuthBackground from '../components/AuthBackground';
 
 // บนเว็บใช้เครื่องเดียวกับ backend; บนมือถือยังใช้ IP เดิม
 const API_URL =
-  Platform.OS === 'web' ? 'http://127.0.0.1:8000' : 'http://192.168.1.43:8000';
+  Platform.OS === 'web' ? (process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000') : 'http://192.168.1.43:8000';
 
 export default function ForgotPasswordScreen() {
   const router = useRouter();

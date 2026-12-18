@@ -19,7 +19,7 @@ import AuthBackground from '../components/AuthBackground';
    หน้าผู้ดูแลระบบ (ใช้บนเว็บเท่านั้น)
    ===================================================== */
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000';
 
 const LEVELS: { name: string; color: string }[] = [
   { name: 'สูงมาก', color: '#C62828' },

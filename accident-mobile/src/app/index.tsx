@@ -28,7 +28,7 @@ import { clearSession, saveSession } from '../utils/session';
 const API_URL = (() => {
   // Web บนคอม
   if (Platform.OS === 'web') {
-    return 'http://127.0.0.1:8000';
+    return (process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000');
   }
 
   /*
@@ -79,7 +79,7 @@ const API_URL = (() => {
     }
   }
 
-  return 'http://127.0.0.1:8000';
+  return (process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000');
 })();
 
 console.log('====================================');

@@ -25,7 +25,7 @@ import AuthBackground from '../components/AuthBackground';
 const API_URL = (() => {
   // Web บนคอมพิวเตอร์
   if (Platform.OS === 'web') {
-    return 'http://127.0.0.1:8000';
+    return (process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000');
   }
 
   // Android มือถือจริง / Expo Go
@@ -63,7 +63,7 @@ const API_URL = (() => {
     }
   }
 
-  return 'http://127.0.0.1:8000';
+  return (process.env.EXPO_PUBLIC_API_URL?.trim() || 'http://127.0.0.1:8000');
 })();
 
 console.log('SAFE ROUTE REGISTER API URL:', API_URL);
